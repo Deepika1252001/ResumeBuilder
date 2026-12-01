@@ -1,0 +1,17 @@
+{
+  "name": "naukri-job-automation",
+  "version": "1.0.0",
+  "description": "Local Playwright automation for searching and applying to Naukri jobs based on resume profile JSON.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js --apply",
+    "login": "node src/index.js --login",
+    "telegram-setup": "node src/index.js --telegram-setup",
+    "dry-run": "node src/index.js --dry-run",
+    "apply": "node src/index.js --apply",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "playwright-core": "^1.52.0"
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "personal_details": {
+    "full_name": "Deepika",
+    "current_location": "Haridwar, Uttarakhand, India",
+    "preferred_job_titles": [
+      "Frontend Developer",
+      "Senior Frontend Developer",
+      "Node.js Developer",
+      "Backend Developer",
+      "Full Stack Engineer",
+      "Senior Full Stack Developer",
+      "Senior Software Engineer"
+    ],
+    "total_experience": "5+ years",
+    "employment_type": "Full-time"
+  },
+  "professional_experience": {
+    "total_experience": "5+ years",
+    "relevant_experience": {
+      "Node.js": "3+ years",
+      "Express.js": "3+ years",
+      "React.js": "5+ years",
+      "TypeScript": "5+ years",
+      "MongoDB": "3+ years",
+      "Redis": "1 years",
+      "AWS": "Hands-on experience",
+      "Next.js": "5+ years"
+    },
+    "primary_specialization": [
+      "Frontend Development",
+      "Full Stack Development",
+      "REST API Development"
+    ],
+    "industry_experience": [
+      "E-Commerce",
+      "AI Agent Application Top brass",
+      "Real Estate Application",
+      "Fintech",
+      "Travel Application"
+    ]
+  },
+  "technical_skills": {
+    "programming_languages": [
+      "JavaScript",
+      "ES6+",
+      "TypeScript",
+      "React.js",
+      "HTML5",
+      "CSS3",
+      "Bootstrap",
+      "Vite",
+      "Responsive Web Design",
+      "API Integration",
+      "Redux",
+      "Redux Toolkit",
+      "React Query",
+      "React Router",
+      "React Hooks",
+      "React Context API",
+      "Reactmemo",
+      "UseCallBack"
+    ],
+    "backend": [
+      "Node.js",
+      "Express.js",
+      "RESTful APIs",
+      "GraphQL",
+      "JWT",
+      "OAuth 2.0",
+      "Middleware",
+      "Authentication",
+      "Authorization"
+    ],
+    "frontend": [
+      "React.js",
+      "Next.js",
+      "HTML5",
+      "CSS3",
+      "Bootstrap",
+      "Vite",
+      "Responsive Web Design",
+      "API Integration"
+    ],
+    "databases_and_caching": [
+      "MongoDB",
+      "Mongoose",
+      "PostgreSQL",
+      "GraphQL",
+      "MongoDB Aggregation"
+    ],
+    "cloud_and_devops": [
+      "AWS EC2",
+      "AWS S3",
+      "AWS Lambda",
+      "AWS API Gateway",
+      "Microsoft Azure",
+      "Azure Blob Storage",
+      "Docker",
+      "GitHub Actions",
+      "CI/CD"
+    ],
+    "real_time_and_notifications": [
+      "Socket.IO",
+      "Push Notifications"
+    ],
+    "testing_and_documentation": [
+      "Jest",
+      "Postman",
+      "Swagger",
+      "OpenAPI"
+    ],
+    "tools_and_other_skills": [
+      "Git",
+      "GitHub",
+      "Application Deployment",
+      "Production Support"
+    ]
+  },
+  "salary_details": {
+    "current_ctc": "13 LPA",
+    "expected_ctc": "18-25 LPA",
+    "expected_ctc_negotiable": true,
+    "currency": "INR"
+  },
+  "notice_period_and_joining": {
+    "notice_period": "Immediate",
+    "notice_period_days": 0,
+    "currently_serving_notice_period": false,
+    "available_to_join_immediately": true
+  },
+  "relocation_and_location_preferences": {
+    "willing_to_relocate": true,
+    "willing_to_relocate_to_gurugram": true,
+    "willing_to_relocate_to_other_cities": true,
+    "preferred_locations": [
+      {
+        "priority": 1,
+        "city": "Delhi"
+      },
+      {
+        "priority": 2,
+        "city": "Noida"
+      },
+      {
+        "priority": 3,
+        "city": "Gurugram"
+      },
+      {
+        "priority": 4,
+        "city": "Bengaluru"
+      },
+      {
+        "priority": 5,
+        "city": "Hyderabad"
+      },
+      {
+        "priority": 6,
+        "city": "Pune"
+      },
+      {
+        "priority": 7,
+        "city": "Mumbai"
+      },
+      {
+        "priority": 8,
+        "city": "Ahmedabad"
+      },
+      {
+        "priority": 9,
+        "city": "PAN India"
+      }
+    ],
+    "preferred_region": "Delhi NCR",
+    "location_selection_rule": "Select Delhi, Noida and Gurugram first. If these are unavailable, select Bengaluru, Hyderabad , Pune ,Ahmedabad and PAN India in that order."
+  },
+  "interview_availability": {
+    "available_for_face_to_face_interview": true,
+    "available_for_face_to_face_interview_at_any_location": true,
+    "available_for_virtual_interview": true,
+    "can_travel_for_interview": true
+  },
+  "job_preferences": {
+    "preferred_roles": [
+      "Frontend Developer",
+      "Senior Frontend Developer",
+      "Senior Full Stack Developer",
+      "Senior Software Engineer",
+      "Node.js Developer",
+      "Backend Developer"
+    ],
+    "preferred_employment_type": "Permanent",
+    "preferred_work_modes": [
+      "On-site",
+      "Hybrid",
+      "Remote"
+    ],
+    "open_to_startups": true,
+    "open_to_product_companies": true,
+    "open_to_service_based_companies": true
+  },
+  "common_naukri_screening_answers": {
+    "total_experience": "5+ years",
+    "relevant_experience_in_nodejs": "5+ years",
+    "experience_in_reactjs": "3+ years",
+    "experience_in_typescript": "3+ years",
+    "experience_in_mongodb": "5+ years",
+    "experience_in_redis": "5+ years",
+    "experience_in_kafka": "2+ years",
+    "experience_in_microservices": "Yes",
+    "experience_in_aws": "Yes",
+    "experience_in_docker": "Yes",
+    "experience_in_rest_api_development": "Yes",
+    "experience_in_postgresql": "Yes",
+    "experience_in_redis_caching": "Yes",
+    "experience_in_ci_cd": "Yes",
+    "experience_in_production_support": "Yes",
+    "willing_to_relocate": "Yes",
+    "willing_to_work_from_office": "Yes",
+    "available_for_face_to_face_interview": "Yes",
+    "available_for_virtual_interview": "Yes",
+    "available_to_join_immediately": "Yes",
+    "current_ctc": "10 LPA",
+    "expected_ctc": "15-18 LPA",
+    "notice_period": "Immediate",
+    "current_location": "Haridwar",
+    "preferred_location": "Delhi NCR"
+  },
+  "additional_screening_questions": {
+    "reason_for_job_change": "Looking for better career opportunities, challenging projects, technical growth and an opportunity to contribute to scalable applications.",
+    "why_should_we_hire_you": "I have 5+ years of experience in Full Stack Development, with strong expertise in Node.js, React.js, TypeScript, MongoDB, Redis and microservices. I have hands-on experience building scalable applications, developing REST APIs, integrating third-party services and supporting production systems.",
+    "current_employment_status": null,
+    "current_company": null,
+    "highest_qualification": "Bachelor of Computer Application (BCA)",
+    "graduation_year": 2017,
+    "willing_to_work_in_shifts": true,
+    "willing_to_travel_for_business": true,
+    "passport_availability": true,
+    "work_authorization": true
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "profilePath": "./Naukri job-application.json",
+  "resumePath": "../Resume/Deepika_CV .pdf",
+  "userDataDir": "./.chrome-profile",
+  "appliedLogPath": "./data/applied-jobs.json",
+  "appliedCsvPath": "./data/applied-jobs.csv",
+  "learnedAnswersPath": "./data/learned-answers.json",
+  "browserChannel": "chrome",
+  "fallbackBrowserChannel": "msedge",
+  "headless": false,
+  "maxApplicationsPerRun": 30,
+  "maxPagesPerQuery": 2,
+  "minDelayMs": 3000,
+  "maxDelayMs": 6500,
+  "experienceYears": 5,
+  "freshnessDays": 7,
+  "skipExternalApply": true,
+  "pauseOnUnknownQuestion": false,
+  "defaultUnknownSkillYears": 0,
+  "telegram": {
+    "enabled": true,
+    "notifyOnApplied": true,
+    "notifyOnExternal": true,
+    "notifyOnDryRun": true,
+    "notifyOnSummary": true
+  },
+  "searchRoles": [
+    "Frontend Developer",
+    "Senior Frontend Developer",
+    "Full Stack Developer",
+    "Senior Full Stack Developer",
+    "Node.js Developer",
+    "Backend Developer",
+    "Senior Software Engineer"
+  ],
+  "searchLocations": [
+    "Delhi / NCR",
+    "Noida",
+    "Gurugram",
+    "Bengaluru",
+    "Hyderabad",
+    "Pune"
+  ],
+  "preferred_locations": [
+    {
+      "priority": 1,
+      "city": "Delhi"
+    },
+    {
+      "priority": 2,
+      "city": "Noida"
+    },
+    {
+      "priority": 3,
+      "city": "Gurugram"
+    },
+    {
+      "priority": 4,
+      "city": "Bengaluru"
+    },
+    {
+      "priority": 5,
+      "city": "Hyderabad"
+    },
+    {
+      "priority": 6,
+      "city": "Pune"
+    },
+    {
+      "priority": 7,
+      "city": "Mumbai"
+    },
+    {
+      "priority": 8,
+      "city": "Ahmedabad"
+    },
+    {
+      "priority": 9,
+      "city": "PAN India"
+    }
+  ],
+  "preferred_region": "Delhi NCR",
+  "location_selection_rule": "Select Delhi, Noida and Gurugram first. If these are unavailable, select Bengaluru, Hyderabad , Pune ,Ahmedabad and PAN India in that order.",
+  "requiredAnyKeywords": [
+    "react",
+    "next.js",
+    "nextjs",
+    "node",
+    "frontend",
+    "front-end",
+    "front end",
+    "full stack",
+    "fullstack",
+    "javascript",
+    "typescript",
+    "mern",
+    "backend",
+    "software engineer",
+    "sde"
+  ],
+  "excludeTitleKeywords": [
+    "intern",
+    "trainee",
+    "fresher",
+    "chief technology",
+    "cto",
+    "vice president",
+    "vp ",
+    "director",
+    "php",
+    "laravel",
+    "wordpress only",
+    "sfcc",
+    "salesforce",
+    "sap ",
+    "java ",
+    "java/",
+    "/java",
+    "spring boot",
+    ".net",
+    "c#",
+    "android",
+    "ios ",
+    "flutter",
+    "react native",
+    "manual test",
+    "qa ",
+    "sdet",
+    "data analyst",
+    "business analyst",
+    "python",
+    "django",
+    "flask",
+    "ruby",
+    "golang",
+    "angular"
+  ],
+  "profileOverrides": {
+    "current_location": "Noida",
+    "preferred_location": "Delhi NCR",
+    "current_company": null,
+    "last_company": "NeoSoft Technology",
+    "current_designation": "Senior Software Engineer",
+    "currently_employed": false,
+    "current_ctc_lpa": 13,
+    "expected_ctc_lpa": 20,
+    "expected_ctc_range": "18-25 LPA",
+    "notice_period_days": 0,
+    "notice_period": "Immediate",
+    "graduation_year": 2022,
+    "highest_qualification": "Bachelor of Computer Application (BCA)",
+    "willing_to_relocate": "Yes",
+    "willing_to_work_from_office": "Yes",
+    "available_for_face_to_face_interview": "Yes",
+    "available_for_virtual_interview": "Yes",
+    "available_to_join_immediately": "Yes",
+    "skill_years": {
+      "react": 5,
+      "nextjs": 5,
+      "typescript": 5,
+      "javascript": 5,
+      "html": 5,
+      "css": 5,
+      "bootstrap": 5,
+      "tailwind": 5,
+      "redux": 5,
+      "react query": 4,
+      "vite": 4,
+      "frontend development": 5,
+      "full stack development": 5,
+      "web development": 5,
+      "software development": 5,
+      "mern": 3,
+      "nodejs": 3,
+      "express": 3,
+      "backend development": 3,
+      "rest api": 3,
+      "mongodb": 3,
+      "postgresql": 2,
+      "graphql": 2,
+      "redis": 1,
+      "databricks": 2,
+      "aws": 2,
+      "azure": 2,
+      "docker": 2,
+      "kubernetes": 2,
+      "ci/cd": 2,
+      "jest": 3,
+      "git": 5,
+      "kafka": 2,
+      "microservices": 2
+    }
+  },
+  "screeningAnswers": {
+    "custom_qa": {
+      "how many years of experience do you have in fullstack development": "5",
+      "how many years of experience do you have in django": "1"
+    }
+  }
+}

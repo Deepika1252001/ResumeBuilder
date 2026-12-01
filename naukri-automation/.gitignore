@@ -1,0 +1,6 @@
+node_modules/
+.chrome-profile/
+data/
+.env
+*.local.json
+*.log
